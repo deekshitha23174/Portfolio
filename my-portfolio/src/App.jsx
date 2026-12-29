@@ -9,21 +9,21 @@ function App() {
       title: "E-Commerce Platform",
       description:
         "A full-featured online shopping platform with cart, checkout, and payment integration.",
-      technologies: ["React", "Node.js", "MongoDB", "Stripe"],
+      technologies: ["React", "Django", "MySQL", "REST API"],
       link: "#"
     },
     {
-      title: "Task Management App",
+      title: "Student Management System",
       description:
-        "Collaborative task manager with real-time updates and team features.",
-      technologies: ["TypeScript", "Firebase", "Tailwind CSS"],
-      link: "#"
+        "A web-based student management application with registration, login, dashboard, and student information management.",
+      technologies: ["Python", "Django", "MySQL", "HTML", "CSS"],
+      link: "https://student-management-system-lrjv.vercel.app/"
     },
     {
-      title: "AI Image Generator",
+      title: "AI Interviewer",
       description:
-        "Generate stunning images using AI with customizable prompts and styles.",
-      technologies: ["React", "OpenAI", "PostgreSQL"],
+        "An AI-powered interview platform that generates personalized interview questions and evaluates candidate responses.",
+      technologies: ["Python", "Streamlit", "Groq API", "LLMs"],
       link: "#"
     }
   ];
@@ -160,7 +160,6 @@ function App() {
         </div>
       </nav>
 
-
       {/* Hero Section */}
       <section className="hero">
 
@@ -179,31 +178,39 @@ function App() {
 
         <div className="social-buttons">
 
+          {/* GitHub */}
           <a
             href="https://github.com/deekshitha23174"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="github-btn"
           >
             GitHub
           </a>
 
+          {/* LinkedIn */}
           <a
-            href="https://linkedin.com/"
+            href="https://www.linkedin.com/in/deekshitha-karnati-33338a283/"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
+            className="linkedin-btn"
           >
             LinkedIn
           </a>
 
-          <a href="/resume.pdf" target="_blank" rel="noreferrer">
+          {/* Resume */}
+          <a
+            href="/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="resume-btn"
+          >
             Resume
           </a>
 
         </div>
 
       </section>
-
 
       {/* Featured Projects Section */}
       <section className="projects">
@@ -234,7 +241,12 @@ function App() {
 
                 </div>
 
-                <a href={project.link} className="view-btn">
+                <a
+                  href={project.link}
+                  className="view-btn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   ↗ View
                 </a>
 
@@ -247,7 +259,6 @@ function App() {
         </div>
 
       </section>
-
 
       {/* Technical Skills Section */}
       <section id="skills" className="skills-section">
@@ -267,7 +278,6 @@ function App() {
           </p>
 
         </div>
-
 
         {/* Skill Carousel */}
         <div className="skill-carousel">
@@ -320,7 +330,6 @@ function App() {
 
         </div>
 
-
         {/* Carousel Dots */}
         <div className="carousel-dots">
 
@@ -340,7 +349,6 @@ function App() {
           ))}
 
         </div>
-
 
         {/* Technology Cards */}
         <div className="skill-list">
@@ -365,7 +373,6 @@ function App() {
         </div>
 
       </section>
-
 
       {/* Contact Information Section */}
       <section id="contact" className="contact-section">
@@ -421,8 +428,6 @@ function App() {
 
       </section>
 
-
-    
     </div>
   );
 }
