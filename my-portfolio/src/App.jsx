@@ -30,7 +30,7 @@ function App() {
     {
       title: "Smart Document Reader",
       description:
-        "A document reading application built using Python and Streamlit.",
+        "A web-based document reading application built using Python and Streamlit.",
       technologies: ["Python", "Streamlit"],
       link: "https://smart-document-reader-2026.streamlit.app/"
     }
@@ -43,103 +43,142 @@ function App() {
       icon: "🐍",
       concepts: [
         "Data Types",
-        "Control Flow",
+        "Variables",
+        "Loops",
         "Functions",
         "OOP Concepts",
         "File Handling",
-        "Exception Handling",
-        "NumPy",
-        "Pandas",
-        "Data Analysis"
+        "Exception Handling"
       ],
       description:
-        "Powerful and versatile language for AI, data science and backend development."
+        "Developing applications and backend solutions using Python programming."
     },
     {
       name: "SQL",
       icon: "🗄️",
       concepts: [
         "SQL Queries",
+        "CRUD Operations",
         "Joins",
         "Subqueries",
+        "Group By",
         "Database Design",
-        "Normalization",
-        "CRUD Operations"
+        "Normalization"
       ],
       description:
-        "Working with relational databases, queries and efficient data management."
+        "Managing relational databases and performing efficient data operations."
     },
     {
       name: "JavaScript",
       icon: "🟨",
       concepts: [
         "Variables",
+        "Data Types",
         "Functions",
-        "DOM Manipulation",
+        "Arrays",
+        "Objects",
         "ES6+",
+        "Callbacks",
+        "DOM Manipulation",
         "Promises",
-        "Async/Await",
-        "Event Handling"
+        "Async/Await"
       ],
       description:
         "Building interactive and dynamic web applications using JavaScript."
+    },
+    {
+      name: "HTML",
+      icon: "🌐",
+      concepts: [
+        "HTML Elements",
+        "Forms",
+        "Tables",
+        "Lists",
+        "Semantic HTML",
+        "Links",
+        "Input Elements"
+      ],
+      description:
+        "Creating structured and accessible web pages using HTML."
+    },
+    {
+      name: "CSS",
+      icon: "🎨",
+      concepts: [
+        "Selectors",
+        "Colors",
+        "Box Model",
+        "Flexbox",
+        "Grid",
+        "Responsive Design",
+        "Animations"
+      ],
+      description:
+        "Designing attractive and responsive web interfaces using CSS."
     },
     {
       name: "React.js",
       icon: "⚛️",
       concepts: [
         "Components",
+        "JSX",
         "Props",
         "State",
-        "Hooks",
-        "React Router",
-        "Context API",
+        "useState Hook",
+        "Event Handling",
+        "Component Rendering",
         "API Integration"
       ],
       description:
-        "Creating reusable and responsive user interfaces using React."
+        "Building reusable and interactive user interfaces using React.js."
     },
     {
-      name: "Java",
-      icon: "☕",
+      name: "Django",
+      icon: "🎯",
       concepts: [
-        "OOP",
-        "Inheritance",
-        "Polymorphism",
-        "Collections",
-        "Exception Handling",
-        "Multithreading"
-      ],
-      description:
-        "Object-oriented programming and application development using Java."
-    },
-    {
-      name: "Node.js",
-      icon: "🟢",
-      concepts: [
-        "Express.js",
-        "REST APIs",
-        "Middleware",
+        "MVT Architecture",
+        "Models",
+        "Views",
+        "Templates",
+        "URL Routing",
+        "ORM",
         "Authentication",
-        "NPM",
-        "Server-side Development"
+        "CRUD Operations"
       ],
       description:
-        "Building scalable backend services and APIs using Node.js."
+        "Developing database-driven web applications using Django."
     },
     {
-      name: "MongoDB",
-      icon: "🍃",
+      name: "API Integration",
+      icon: "🔗",
       concepts: [
-        "CRUD Operations",
-        "Collections",
-        "Documents",
-        "Aggregation",
-        "Schema Design",
-        "Database Queries"
+        "REST APIs",
+        "HTTP Methods",
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE",
+        "JSON",
+        "API Requests",
+        "Frontend-Backend Integration"
       ],
       description:
-        "Managing flexible NoSQL databases for modern applications."
+        "Connecting frontend and backend applications using REST APIs."
+    },
+    {
+      name: "Generative AI",
+      icon: "🤖",
+      concepts: [
+        "Large Language Models",
+        "Prompt Engineering",
+        "LLM Integration",
+        "Groq API",
+        "OpenAI API",
+        "AI Chatbots",
+        "AI Applications"
+      ],
+      description:
+        "Building AI-powered applications using Generative AI and Large Language Models."
     }
   ];
 
