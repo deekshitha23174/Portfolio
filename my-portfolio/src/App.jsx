@@ -247,7 +247,7 @@ function App() {
           </a>
 
           <a
-            href="/Karnati%20Deekshitha.pdf"
+            href="/resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="resume-btn"
