@@ -3,28 +3,36 @@ import { useState } from "react";
 import "./App.css";
 
 function App() {
+
   // Featured Projects
   const projects = [
     {
-      title: "E-Commerce Platform",
-      description:
-        "A full-featured online shopping platform with cart, checkout, and payment integration.",
-      technologies: ["React", "Django", "MySQL", "REST API"],
-      link: "#"
-    },
-    {
       title: "Student Management System",
       description:
-        "A web-based student management application with registration, login, dashboard, and student information management.",
+        "A web-based student management application featuring student registration, login, dashboard, and student information management using Django and MySQL.",
       technologies: ["Python", "Django", "MySQL", "HTML", "CSS"],
       link: "https://student-management-system-lrjv.vercel.app/"
     },
     {
       title: "AI Interviewer",
       description:
-        "An AI-powered interview platform that generates personalized interview questions and evaluates candidate responses.",
-      technologies: ["Python", "Streamlit", "Groq API", "LLMs"],
-      link: "#"
+        "An AI-powered interview platform that generates personalized interview questions based on resumes and job roles, evaluates answers, and provides AI-generated feedback.",
+      technologies: ["Python", "Streamlit", "Groq API", "LLMs", "Generative AI"],
+      link: "https://ai-interviewer-zuqn.vercel.app/"
+    },
+    {
+      title: "React-Django Online Shopping",
+      description:
+        "A full-stack online shopping application integrating a React frontend with a Django backend, REST API integration, shopping cart functionality, and MySQL database.",
+      technologies: ["React.js", "Python", "Django REST Framework", "MySQL"],
+      link: "https://github.com/deekshitha23174/react-django-online-shopping"
+    },
+    {
+      title: "Smart Document Reader",
+      description:
+        "A document reading application built using Python and Streamlit.",
+      technologies: ["Python", "Streamlit"],
+      link: "https://smart-document-reader-2026.streamlit.app/"
     }
   ];
 
@@ -150,6 +158,7 @@ function App() {
       {/* Navigation Bar */}
       <nav className="top-nav">
         <div className="nav-links">
+
           <a href="#skills" className="skills-link">
             Skills
           </a>
@@ -157,6 +166,7 @@ function App() {
           <a href="#contact" className="contact-link">
             Contact Info
           </a>
+
         </div>
       </nav>
 
@@ -176,9 +186,9 @@ function App() {
           AI-powered solutions using modern technologies.
         </p>
 
+        {/* Social Buttons */}
         <div className="social-buttons">
 
-          {/* GitHub */}
           <a
             href="https://github.com/deekshitha23174"
             target="_blank"
@@ -188,7 +198,6 @@ function App() {
             GitHub
           </a>
 
-          {/* LinkedIn */}
           <a
             href="https://www.linkedin.com/in/deekshitha-karnati-33338a283/"
             target="_blank"
@@ -198,9 +207,8 @@ function App() {
             LinkedIn
           </a>
 
-          {/* Resume */}
           <a
-            href="/resume.pdf"
+            href="/Karnati%20Deekshitha.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="resume-btn"
@@ -293,8 +301,11 @@ function App() {
           <div className="skill-main-card">
 
             <div className="skill-logo">
+
               <span>{currentSkill.icon}</span>
+
               <h3>{currentSkill.name}</h3>
+
             </div>
 
             <div className="skill-details">
@@ -306,8 +317,11 @@ function App() {
                 {currentSkill.concepts.map((concept, index) => (
 
                   <span className="concept" key={index}>
+
                     <span className="check-icon">✓</span>
+
                     {concept}
+
                   </span>
 
                 ))}
@@ -364,8 +378,11 @@ function App() {
               }
               onClick={() => changeSkill(index)}
             >
+
               <span>{skill.icon}</span>
+
               <p>{skill.name}</p>
+
             </button>
 
           ))}
@@ -393,35 +410,47 @@ function App() {
         <div className="contact-details">
 
           <div className="contact-card">
+
             <span>👤</span>
+
             <div>
               <h3>Name</h3>
               <p>Deekshitha</p>
             </div>
+
           </div>
 
           <div className="contact-card">
+
             <span>✉️</span>
+
             <div>
               <h3>Email</h3>
               <p>deekshithakarnati12@gmail.com</p>
             </div>
+
           </div>
 
           <div className="contact-card">
+
             <span>📞</span>
+
             <div>
               <h3>Phone Number</h3>
               <p>+91 9398472528</p>
             </div>
+
           </div>
 
           <div className="contact-card">
+
             <span>📍</span>
+
             <div>
               <h3>Address</h3>
               <p>Hyderabad, Telangana, India</p>
             </div>
+
           </div>
 
         </div>
